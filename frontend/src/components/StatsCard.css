@@ -1,0 +1,125 @@
+.stats-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.stats-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.stats-bg-decoration {
+  position: absolute;
+  top: 0;
+  right: -30px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.stats-icon {
+  font-size: 2.5rem;
+  z-index: 1;
+}
+
+.stats-content {
+  flex: 1;
+  z-index: 1;
+}
+
+.stats-label {
+  color: #718096;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stats-value {
+  color: #2d3748;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Color Variations */
+.stats-card-blue {
+  border-top: 3px solid #3182ce;
+}
+
+.stats-card-blue .stats-bg-decoration {
+  background: #3182ce;
+}
+
+.stats-card-orange {
+  border-top: 3px solid #ed8936;
+}
+
+.stats-card-orange .stats-bg-decoration {
+  background: #ed8936;
+}
+
+.stats-card-purple {
+  border-top: 3px solid #9f7aea;
+}
+
+.stats-card-purple .stats-bg-decoration {
+  background: #9f7aea;
+}
+
+.stats-card-green {
+  border-top: 3px solid #38a169;
+}
+
+.stats-card-green .stats-bg-decoration {
+  background: #38a169;
+}
+
+@media (max-width: 768px) {
+  .stats-card {
+    padding: 15px;
+  }
+
+  .stats-icon {
+    font-size: 2rem;
+  }
+
+  .stats-value {
+    font-size: 1.5rem;
+  }
+
+  .stats-label {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-card {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .stats-icon {
+    font-size: 1.8rem;
+  }
+
+  .stats-value {
+    font-size: 1.3rem;
+  }
+
+  .stats-label {
+    font-size: 0.7rem;
+  }
+}

@@ -1,0 +1,12 @@
+.git
+.gitignore
+.vscode
+.idea
+*.log
+.DS_Store
+node_modules
+__pycache__
+*.pyc
+backend/myvn
+frontend/node_modules
+.env
